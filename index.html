@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Double Celebration 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<!-- Opening Screen -->
+<div id="openingScreen" class="screen active">
+    <h1 class="main-title">
+        💘 Happy Valentine's Day & Happy Birthday 🎂💖
+    </h1>
+    <h2 class="name-animation">Monika</h2>
+    <button onclick="enterCelebration()">Enter The Surprise ✨</button>
+</div>
+
+<!-- Celebration Screen -->
+<div id="celebrationScreen" class="screen">
+    <h1 class="celebration-title">
+        🎉 Double Celebration For Monika 💖🎂
+    </h1>
+
+    <div class="slideshow">
+        <img id="slide" src="images/photo1.jpg">
+    </div>
+
+    <div class="message-card">
+        <p id="typing-text"></p>
+    </div>
+
+    <button onclick="showLetter()">💌 Open Love Letter</button>
+    <button onclick="playMusic()">🎵 Play Music</button>
+
+    <audio id="music" src="birthday.mp3"></audio>
+</div>
+
+<!-- Love Letter Popup -->
+<div id="letterPopup" class="popup">
+    <div class="popup-content">
+        <h2>My Dearest Monika 💖</h2>
+        <p>
+            Today the world celebrates Love…  
+            And I celebrate YOU 💖  
+            The most beautiful soul born on this special day.  
+            Double celebration, double happiness, forever special ✨
+        </p>
+        <button onclick="closeLetter()">Close 💕</button>
+    </div>
+</div>
+
+<canvas id="effectsCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html> 
